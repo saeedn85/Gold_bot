@@ -1,1 +1,6 @@
+   aiogram==3.15.0
+   requests==2.32.3
+   TELEGRAM_BOT_TOKEN = "9142994361:AAE985soXibOJtVWy71aqTBnyKdDvrQCtfI"
+   TWELVE_DATA_API_KEY = "3bb8087730c545878b9bdc5426be3f8a"
+
 
